@@ -17,4 +17,3 @@ MSM BAKEHOUSE is a static multi-page bakery website built using HTML and CSS. It
 * Member 1: Menal Qasim (26F-0696)
 * Member 2: Minahil (26F-0700)
 * Member 3: Siddiqa Daood (26F-0686)
-* 
